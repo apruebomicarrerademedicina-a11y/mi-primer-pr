@@ -12,7 +12,7 @@ Contiene un script sencillo (`saludo.py`) que imprime un mensaje de bienvenida.
 python saludo.py
 ```
 
-## Como contribuir
+## Cómo contribuir
 
 1. Crea una rama nueva
 2. Haz tus cambios
